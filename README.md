@@ -1,12 +1,29 @@
-## VDAS (Video Detector Audio Switch)
+# VDAS (Video Detector Audio Switch)
 
-UPDATE: 20th April 2026.  This evaluation board is no longer supported.
+<!-- ditronix-project-overview -->
+VDAS detects composite-video synchronisation and provides outputs for video detection and audio-squelch applications.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/vdas/) · [Code docs](https://docs.ditronix.net/code/VDAS-Video-Detector-Audio-Switch/) · [GitHub Wiki](https://github.com/DitroniX/VDAS-Video-Detector-Audio-Switch/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/VDAS-Video-Detector-Audio-Switch/wiki/Updates)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Status | Evaluation board; no longer supported. |
+| Input | Composite-video sync detection. |
+| Outputs | Signals determined by the detected video state. |
+| Applications | Amateur television and receiver monitoring. |
+<!-- /ditronix-project-at-a-glance -->
+
+UPDATE: 20th April 2026.  This evaluation board is no longer supported.
+
+
 
 VDAS (Video Detect and Audio Squelch), is a small board (Size 45mm x 20mm x 5mm – excluding BNC), that simply detects video sync (taken from an ATV receiver for example), and then provides a couple of outputs depending on the video state.
 
