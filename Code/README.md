@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **VDAS Video Detector and A
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/vdas/) · [GitHub Wiki](https://github.com/DitroniX/VDAS-Video-Detector-Audio-Switch/wiki)
+[Project overview](https://docs.ditronix.net/projects/vdas/) · [GitHub Wiki](https://github.com/DitroniX/VDAS-Video-Detector-Audio-Switch/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/VDAS-Video-Detector-Audio-Switch/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 This folder currently contains documentation. There are no example source files in this folder.
